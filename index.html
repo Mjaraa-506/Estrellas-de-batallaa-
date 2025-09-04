@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <title>Estrellas de Batalla</title>
+  <link rel="manifest" href="manifest.json">
+  <link rel="stylesheet" href="style.css">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="apple-mobile-web-app-title" content="Estrellas de Batalla">
+  <link rel="apple-touch-icon" href="icon-192.png">
+</head>
+<body>
+  <section id="menu" class="screen visible">
+    <h1>Estrellas de Batalla</h1>
+    <div class="menu-buttons">
+      <button id="btnPlay">Jugar</button>
+      <button id="btnCharacters">Elegir personaje</button>
+    </div>
+  </section>
+
+  <section id="character" class="screen">
+    <h2>Elige tu personaje</h2>
+    <div class="characters">
+      <button class="char" data-id="guerrero">
+        <img src="assets/guerrero.png" alt="Guerrero">
+        <span>Guerrero<br><small>Vida alta, lento</small></span>
+      </button>
+      <button class="char" data-id="arquero">
+        <img src="assets/arquero.png" alt="Arquero">
+        <span>Arquero<br><small>Disparo rápido</small></span>
+      </button>
+      <button class="char" data-id="mago">
+        <img src="assets/mago.png" alt="Mago">
+        <span>Mago<br><small>Velocidad alta</small></span>
+      </button>
+    </div>
+    <div class="menu-buttons">
+      <button id="btnBackMenu">Volver</button>
+      <button id="btnStartFromChars">Jugar</button>
+    </div>
+  </section>
+
+  <section id="gameWrap" class="screen">
+    <canvas id="game" width="960" height="540"></canvas>
+    <div id="mobileControls">
+      <div class="dpad">
+        <button class="mv" data-dx="-1" data-dy="0">◀︎</button>
+        <div class="vert">
+          <button class="mv" data-dx="0" data-dy="-1">▲</button>
+          <button class="mv" data-dx="0" data-dy="1">▼</button>
+        </div>
+        <button class="mv" data-dx="1" data-dy="0">▶︎</button>
+      </div>
+      <button id="shootBtn">DISPARO</button>
+    </div>
+    <div id="hud">
+      <span id="hudHp">❤ 0</span>
+      <span id="hudRound">Ronda 1</span>
+      <span id="hudLeft">Enemigos: 0</span>
+    </div>
+  </section>
+
+  <section id="gameover" class="screen">
+    <h2 id="overTitle">Fin de la partida</h2>
+    <p id="overDesc"></p>
+    <div class="menu-buttons">
+      <button id="btnRetry">Reintentar</button>
+      <button id="btnMenu">Volver al menú</button>
+    </div>
+  </section>
+
+  <script src="script.js"></script>
+</body>
+</html>

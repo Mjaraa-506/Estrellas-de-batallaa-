@@ -1,0 +1,39 @@
+*{box-sizing:border-box}
+body{
+  margin:0; background:#0b0b0f; color:#fff; font-family:system-ui, Arial, sans-serif;
+  -webkit-touch-callout:none; -webkit-user-select:none; user-select:none;
+}
+h1{font-size:42px; margin-bottom:24px; text-align:center}
+h2{margin:16px 0 8px; text-align:center}
+.screen{display:none; width:100vw; height:100vh; padding:16px; position:relative}
+.visible{display:flex; flex-direction:column; justify-content:center; align-items:center}
+.menu-buttons{display:flex; gap:12px; margin-top:8px; flex-wrap:wrap; justify-content:center}
+button{
+  background:#3a7afe; color:#fff; border:none; border-radius:10px;
+  padding:12px 18px; font-size:16px; font-weight:700; box-shadow:0 4px 12px rgba(0,0,0,.25);
+}
+button:active{transform:scale(.98)}
+
+.characters{display:flex; gap:14px; flex-wrap:wrap; justify-content:center; max-width:900px}
+.char{
+  display:flex; flex-direction:column; align-items:center; gap:6px;
+  background:#15151c; border:2px solid #272737; padding:12px; border-radius:12px;
+}
+.char img{width:96px; height:96px; image-rendering:pixelated}
+.char span{font-size:14px; text-align:center}
+
+#gameWrap{align-items:center; justify-content:center; padding-top:12px}
+#game{width:92vw; max-width:1100px; height:auto; background:#10131a; border:2px solid #293042; border-radius:10px}
+#hud{
+  position:absolute; top:10px; left:10px; right:10px; display:flex; gap:10px;
+  justify-content:space-between; font-weight:700; text-shadow:0 2px 4px rgba(0,0,0,.6);
+}
+#mobileControls{
+  position:absolute; left:10px; bottom:10px; right:10px; display:flex; justify-content:space-between; align-items:flex-end; gap:10px;
+}
+.dpad{display:flex; align-items:center; gap:8px}
+.dpad .vert{display:flex; flex-direction:column; gap:8px}
+.mv{width:56px; height:56px; border-radius:50%}
+#shootBtn{width:120px; height:56px; border-radius:16px; font-size:14px}
+
+#gameover p{text-align:center; opacity:.9}
